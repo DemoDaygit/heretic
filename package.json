@@ -1,0 +1,32 @@
+{
+  "name": "heretic",
+  "version": "1.0.0",
+  "description": "Проект для работы через браузер Brave",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "serve": "python3 -m http.server 3000",
+    "test": "echo \"Тесты еще не настроены\" && exit 0"
+  },
+  "keywords": [
+    "brave",
+    "browser",
+    "web",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/heretic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/heretic/issues"
+  },
+  "homepage": "https://github.com/yourusername/heretic#readme"
+}
